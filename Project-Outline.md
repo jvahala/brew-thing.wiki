@@ -10,7 +10,9 @@
 1. mySQL database population with parsed web crawler data - **Natalia**
 2. Build dataset from UI slider positions - **Josh/Shane**
 3. Set up prettified UI - **Shane**
-4. 
+4. Classify style groups from dataset - **Josh**
+5. Parse flavor information into key flavor categories and strengths for each ingredient - **Josh**
+6. 
 
 
 ### Completed Tasks
