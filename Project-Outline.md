@@ -1,0 +1,18 @@
+
+# Brew-thing Project Outline
+###  In Progress Tasks
+1. Build parsers for returned web crawler data (hops parser complete) - **Josh**
+2. Set up basic UI - **Shane**
+3. 
+
+
+### Not Yet Started Tasks 
+1. mySQL database population with parsed web crawler data - **Natalia**
+2. Build dataset from UI slider positions - **Josh/Shane**
+3. Set up prettified UI - **Shane**
+4. 
+
+
+### Completed Tasks
+1. Build web crawler for byo.com/resources
+2. 
