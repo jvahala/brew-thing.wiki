@@ -12,7 +12,8 @@
 3. Set up prettified UI - **Shane**
 4. Classify style groups from dataset - **Josh**
 5. Parse flavor information into key flavor categories and strengths for each ingredient - **Josh**
-6. 
+6. Develop math backbone to get quantities of ingredients for given input IBU/ABV/SRM/etc - **Shane**
+7. 
 
 
 ### Completed Tasks
