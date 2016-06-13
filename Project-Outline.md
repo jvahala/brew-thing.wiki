@@ -2,7 +2,7 @@
 # Brew-thing Project Outline
 ###  In Progress Tasks
 1. Build parsers for returned web crawler data (hops parser complete) - **Josh**
-2. Set up basic UI - **Shane**
+2. 
 3. 
 
 
@@ -16,5 +16,5 @@
 
 
 ### Completed Tasks
-1. Build web crawler for byo.com/resources
-2. 
+1. Build web crawler for byo.com/resources - **Josh**
+2. Set up basic UI - **Shane**
