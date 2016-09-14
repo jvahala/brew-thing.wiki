@@ -1,3 +1,1 @@
-Welcome to the brew-thing wiki!
-
-We have fun here.
+Welcome to the brew-thing wiki, we have fun here!
